@@ -84,6 +84,13 @@ The tenth exercise builds a neural network from its pieces before comparing it w
 
 > [Google Colab](https://colab.research.google.com/github/lubsar/VSB-FEI-Fundamentals-of-Machine-Learning-2026-Fork/blob/main/fml_10.ipynb)
 
+## Exercise 11
+The eleventh exercise treats regression as a complete modelling task rather than "classification with continuous labels". You match MAE, RMSE, MAPE and R² to the questions they answer, compare one-feature and multivariable linear regression, and read residual plots instead of relying on a single score. Ridge and Lasso are explained through their coefficients and the need for scaled features, and regression versions of Random Forest and histogram gradient boosting are added. All models are compared under one cross-validation protocol on the Petrol Consumption, Diabetes and House Prices datasets, and the exercise closes by judging the effect of a log-transformed target, ending in a three-dataset regression memo.
+
+> [Jupyter Notebook](https://github.com/lubsar/VSB-FEI-Fundamentals-of-Machine-Learning-2026-Fork/blob/main/fml_11.ipynb)
+
+> [Google Colab](https://colab.research.google.com/github/lubsar/VSB-FEI-Fundamentals-of-Machine-Learning-2026-Fork/blob/main/fml_11.ipynb)
+
 ## How to create a Python Virtual Enviroment named `venv`
 ### Create `venv`
 ```
